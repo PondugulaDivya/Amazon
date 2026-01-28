@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #131921;
+    color: white;
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    color: orange;
+    font-size: 24px;
+}
+
+.navbar input {
+    width: 300px;
+    padding: 8px;
+}
+
+.navbar button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 0 5px gray;
+}
+
+.card button {
+    background-color: orange;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}

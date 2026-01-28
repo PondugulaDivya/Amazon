@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon Basic Demo</title>
+
+    <!-- CSS linking -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="navbar">
+        <h2 class="logo">amazon</h2>
+
+        <input type="text" id="searchBox" placeholder="Search products">
+
+        <button onclick="searchProduct()">Search</button>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="products">
+
+        <div class="card">
+            <h3>Mobile Phone</h3>
+            <p>Price: ₹15,000</p>
+            <button onclick="addToCart('Mobile Phone')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <h3>Laptop</h3>
+            <p>Price: ₹45,000</p>
+            <button onclick="addToCart('Laptop')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <h3>Headphones</h3>
+            <p>Price: ₹2,000</p>
+            <button onclick="addToCart('Headphones')">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- JS linking -->
+    <script src="script.js"></script>
+
+</body>
+</html>
